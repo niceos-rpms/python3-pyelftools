@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eliben/pyelftools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Unlicense AND MIT"
+          }
+        }
+      ],
+      "name": "python3-pyelftools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyelftools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.32-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1ad5fd5630705356b1f531b72d7f8a179047f15fea80f01ae9be967720d2e701"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "aae81a990d552740fc83400c1e191c7d508323a30ef910e783ae6cdbf6314b11"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyelftools@0.32-1",
+      "type": "library",
+      "version": "0.32-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82d0399bce74d162fba75b3568ad47bf48ed2c5e028b72026bdc2f678903de7d"
+        }
+      ],
+      "name": "python3-pyelftools-0.32.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/eliben/pyelftools/archive/v0.32/python3-pyelftools-0.32.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "python3-pyelftools-0.32.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pyelftools",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pyelftools"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyelftools"
+        }
+      ],
+      "purl": "pkg:pypi/pyelftools@0.32",
+      "type": "library",
+      "version": "0.32"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/eliben/pyelftools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Unlicense AND MIT"
+          }
+        }
+      ],
+      "name": "python3-pyelftools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyelftools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.32-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1ad5fd5630705356b1f531b72d7f8a179047f15fea80f01ae9be967720d2e701"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "aae81a990d552740fc83400c1e191c7d508323a30ef910e783ae6cdbf6314b11"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyelftools@0.32-1",
+      "type": "library",
+      "version": "0.32-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

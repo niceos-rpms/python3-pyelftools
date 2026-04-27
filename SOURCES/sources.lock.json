@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "python3-pyelftools-0.32.tar.gz",
+      "gost12": "4ace9a6287792adcb3d03ebeb5ea300a2a90969432d63a40d5e5da5a69d3dcc9",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "python3-pyelftools-0.32.tar.gz",
+      "remote_url": "https://github.com/eliben/pyelftools/archive/v0.32/python3-pyelftools-0.32.tar.gz",
+      "sha256": "82d0399bce74d162fba75b3568ad47bf48ed2c5e028b72026bdc2f678903de7d",
+      "size": 15168340,
+      "token": "https://github.com/eliben/pyelftools/archive/v0.32/python3-pyelftools-0.32.tar.gz",
+      "wanted": "python3-pyelftools-0.32.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pyelftools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.32-1",
+    "name": "python3-pyelftools",
+    "release": "1",
+    "version": "0.32"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pyelftools.spec",
+    "gost12": "2ddd3e091ca242ed9486b441becd0aa562806bde9c5005cff326f6f501dbdeec",
+    "preprocessed_sha256": "19bc7bcd04e15303637a6db1254a7577b0cbec1d4d41edc735e6811b0805e897",
+    "sha256": "1ad5fd5630705356b1f531b72d7f8a179047f15fea80f01ae9be967720d2e701"
+  }
+}

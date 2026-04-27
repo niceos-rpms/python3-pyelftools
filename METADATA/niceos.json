@@ -1,0 +1,98 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:eliben:pyelftools:*:*:*:*:*:*:*:*",
+      "reason": "github eliben/pyelftools"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pyelftools:python3-pyelftools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pyelftools@0.32",
+    "purl_rpm": "pkg:rpm/python3-pyelftools@0.32-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pyelftools",
+      "version": "0.32"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "aae81a990d552740fc83400c1e191c7d508323a30ef910e783ae6cdbf6314b11",
+  "metadata_format": 2,
+  "package_dir": "python3-pyelftools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pyelftools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "python3-pyelftools-0.32.tar.gz",
+        "gost12": "4ace9a6287792adcb3d03ebeb5ea300a2a90969432d63a40d5e5da5a69d3dcc9",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "python3-pyelftools-0.32.tar.gz",
+        "remote_url": "https://github.com/eliben/pyelftools/archive/v0.32/python3-pyelftools-0.32.tar.gz",
+        "sha256": "82d0399bce74d162fba75b3568ad47bf48ed2c5e028b72026bdc2f678903de7d",
+        "size": 15168340,
+        "token": "https://github.com/eliben/pyelftools/archive/v0.32/python3-pyelftools-0.32.tar.gz",
+        "wanted": "python3-pyelftools-0.32.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.32-1",
+    "gost12": "2ddd3e091ca242ed9486b441becd0aa562806bde9c5005cff326f6f501dbdeec",
+    "license": "Unlicense AND MIT",
+    "name_tag": "python3-pyelftools",
+    "preprocessed_sha256": "19bc7bcd04e15303637a6db1254a7577b0cbec1d4d41edc735e6811b0805e897",
+    "release": "1",
+    "sha256": "1ad5fd5630705356b1f531b72d7f8a179047f15fea80f01ae9be967720d2e701",
+    "summary": "A set of tools for analyzing and manipulating ELF files in Python",
+    "url": "https://github.com/eliben/pyelftools",
+    "version": "0.32"
+  },
+  "upstream_hints": {
+    "github": [
+      "eliben/pyelftools"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
